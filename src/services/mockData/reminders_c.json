@@ -1,0 +1,70 @@
+{
+  "_meta": {
+    "_table": { "label": "Reminder", "plural": "Reminders", "icon": "BellRing" },
+    "Name": { "type": "Text", "label": "Reminder", "required": true },
+    "elder_c": { "type": "Lookup", "label": "Elder", "lookup": "elders_c", "required": true },
+    "type_c": { "type": "Picklist", "label": "Type", "values": "Medication,Routine,Appointment" },
+    "repeat_c": { "type": "Picklist", "label": "Repeats", "values": "Once,Daily,Weekly" },
+    "remindAt_c": { "type": "DateTime", "label": "Next reminder" },
+    "spokenMessage_c": { "type": "MultilineText", "label": "What the robot says" },
+    "active_c": { "type": "Boolean", "label": "Active" }
+  },
+  "records": [
+    {
+      "Id": "7e3d0001-9b15-4a6f-8c20-d4a1e8b30001", "Name": "Blood pressure tablet",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Medication", "repeat_c": "Daily", "remindAt_c": "2026-10-30T02:30:00Z", "active_c": true,
+      "spokenMessage_c": "Time for your blood pressure tablet, Shanti. One tablet with a glass of water, please.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-09-03T09:00:00Z", "ModifiedOn": "2026-09-03T09:00:00Z"
+    },
+    {
+      "Id": "7e3d0002-9b15-4a6f-8c20-d4a1e8b30002", "Name": "Evening walk",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Routine", "repeat_c": "Daily", "remindAt_c": "2026-10-29T11:30:00Z", "active_c": true,
+      "spokenMessage_c": "The weather is lovely, Shanti. Shall we take our evening walk around the block?",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-09-03T09:10:00Z", "ModifiedOn": "2026-09-03T09:10:00Z"
+    },
+    {
+      "Id": "7e3d0003-9b15-4a6f-8c20-d4a1e8b30003", "Name": "Cardiology check-up with Dr. Sen",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Appointment", "repeat_c": "Once", "remindAt_c": "2026-11-03T05:00:00Z", "active_c": true,
+      "spokenMessage_c": "Shanti, you have an appointment with Dr. Sen today. Anita will pick you up at ten.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-20T09:00:00Z", "ModifiedOn": "2026-10-20T09:00:00Z"
+    },
+    {
+      "Id": "7e3d0004-9b15-4a6f-8c20-d4a1e8b30004", "Name": "Diabetes tablet with dinner",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Medication", "repeat_c": "Daily", "remindAt_c": "2026-10-29T14:00:00Z", "active_c": true,
+      "spokenMessage_c": "Dinner is ready, Shanti. Please take your evening tablet with your first bite.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-09-03T09:20:00Z", "ModifiedOn": "2026-09-03T09:20:00Z"
+    },
+    {
+      "Id": "7e3d0005-9b15-4a6f-8c20-d4a1e8b30005", "Name": "Sunday call with Anita",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Routine", "repeat_c": "Weekly", "remindAt_c": "2026-11-01T13:00:00Z", "active_c": true,
+      "spokenMessage_c": "Anita will be calling in a few minutes, Shanti. Shall I put the call on the big screen?",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-09-05T09:00:00Z", "ModifiedOn": "2026-09-05T09:00:00Z"
+    },
+    {
+      "Id": "7e3d0006-9b15-4a6f-8c20-d4a1e8b30006", "Name": "Physio stretches",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Routine", "repeat_c": "Daily", "remindAt_c": "2026-10-30T05:00:00Z", "active_c": false,
+      "spokenMessage_c": "Time for your gentle stretches. Hold the chair and we will go through them together.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-09-12T09:00:00Z", "ModifiedOn": "2026-10-20T09:00:00Z"
+    },
+    {
+      "Id": "7e3d0007-9b15-4a6f-8c20-d4a1e8b30007", "Name": "Hearing aid batteries",
+      "elder_c": { "Id": "e1de0002-5a10-4c2b-9d11-7b3a90c4e002", "Name": "Arun Mukherjee" },
+      "type_c": "Routine", "repeat_c": "Weekly", "remindAt_c": "2026-11-01T04:30:00Z", "active_c": true,
+      "spokenMessage_c": "Arun, it is time to check the batteries in your hearing aid.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-09-11T09:00:00Z", "ModifiedOn": "2026-09-11T09:00:00Z"
+    },
+    {
+      "Id": "7e3d0008-9b15-4a6f-8c20-d4a1e8b30008", "Name": "Vitamin D capsule",
+      "elder_c": { "Id": "e1de0002-5a10-4c2b-9d11-7b3a90c4e002", "Name": "Arun Mukherjee" },
+      "type_c": "Medication", "repeat_c": "Weekly", "remindAt_c": "2026-11-02T03:00:00Z", "active_c": true,
+      "spokenMessage_c": "Arun, your weekly vitamin D capsule is due. Please take it with breakfast.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-09-11T09:10:00Z", "ModifiedOn": "2026-09-11T09:10:00Z"
+    }
+  ]
+}

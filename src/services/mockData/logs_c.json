@@ -1,0 +1,82 @@
+{
+  "_meta": {
+    "_table": { "label": "Check-in", "plural": "Check-ins", "icon": "MessageCircleHeart" },
+    "Name": { "type": "Text", "label": "Topic", "required": true },
+    "elder_c": { "type": "Lookup", "label": "Elder", "lookup": "elders_c", "required": true },
+    "loggedAt_c": { "type": "DateTime", "label": "When" },
+    "mood_c": { "type": "Picklist", "label": "Mood", "values": "Neutral,Positive,Distressed" },
+    "transcript_c": { "type": "MultilineText", "label": "Transcript" }
+  },
+  "records": [
+    {
+      "Id": "109a0001-4d82-4e0b-9f37-b6c5a2d10001", "Name": "Morning check-in",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "loggedAt_c": "2026-10-29T01:40:00Z", "mood_c": "Neutral",
+      "transcript_c": "Robot: Good morning, Shanti. How did you sleep?\nShanti: Not so well. I woke up a few times.\nRobot: I am sorry to hear that. Would you like some warm milk with your tea?\nShanti: Yes, that would be nice.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-29T01:40:00Z", "ModifiedOn": "2026-10-29T01:40:00Z"
+    },
+    {
+      "Id": "109a0002-4d82-4e0b-9f37-b6c5a2d10002", "Name": "Afternoon chat about the garden",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "loggedAt_c": "2026-10-28T09:20:00Z", "mood_c": "Positive",
+      "transcript_c": "Shanti: The jasmine has started flowering again!\nRobot: That is wonderful. Would you like me to remind you to water it tomorrow?\nShanti: Please do. Anita says I overwater it, but I do not think so.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-28T09:20:00Z", "ModifiedOn": "2026-10-28T09:20:00Z"
+    },
+    {
+      "Id": "109a0003-4d82-4e0b-9f37-b6c5a2d10003", "Name": "Worried about her pulse",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "loggedAt_c": "2026-10-28T15:35:00Z", "mood_c": "Distressed",
+      "transcript_c": "Shanti: My heart feels like it is racing. Is something wrong?\nRobot: Let us sit down together and take slow breaths. I have let Rohan know.\nShanti: Thank you. I feel a little better now.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-28T15:35:00Z", "ModifiedOn": "2026-10-28T15:35:00Z"
+    },
+    {
+      "Id": "109a0004-4d82-4e0b-9f37-b6c5a2d10004", "Name": "Evening music request",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "loggedAt_c": "2026-10-27T13:10:00Z", "mood_c": "Positive",
+      "transcript_c": "Shanti: Could you play some Rabindrasangeet?\nRobot: Of course. Shall I start with Ekla Chalo Re?\nShanti: Yes, and turn it up a little.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-27T13:10:00Z", "ModifiedOn": "2026-10-27T13:10:00Z"
+    },
+    {
+      "Id": "109a0005-4d82-4e0b-9f37-b6c5a2d10005", "Name": "Night-time wake-up",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "loggedAt_c": "2026-10-27T22:55:00Z", "mood_c": "Distressed",
+      "transcript_c": "Shanti: I cannot find my glasses and I cannot sleep.\nRobot: They are on the table beside your bed. Shall I turn on the lamp?\nShanti: Oh, there they are. Thank you. I feel silly.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-27T22:55:00Z", "ModifiedOn": "2026-10-27T22:55:00Z"
+    },
+    {
+      "Id": "109a0006-4d82-4e0b-9f37-b6c5a2d10006", "Name": "Video call with granddaughter",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "loggedAt_c": "2026-10-26T14:30:00Z", "mood_c": "Positive",
+      "transcript_c": "Shanti: Piya is coming to visit at Diwali!\nRobot: That is lovely news. Should I add it to your calendar?\nShanti: Yes, and remind me to make her favourite sweets.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-26T14:30:00Z", "ModifiedOn": "2026-10-26T14:30:00Z"
+    },
+    {
+      "Id": "109a0007-4d82-4e0b-9f37-b6c5a2d10007", "Name": "Feeling low on Sunday",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "loggedAt_c": "2026-10-25T10:05:00Z", "mood_c": "Distressed",
+      "transcript_c": "Shanti: Nobody has called today.\nRobot: I am here with you. Would you like me to ring Anita?\nShanti: No, no. She is busy. Just stay and talk for a while.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-25T10:05:00Z", "ModifiedOn": "2026-10-25T10:05:00Z"
+    },
+    {
+      "Id": "109a0008-4d82-4e0b-9f37-b6c5a2d10008", "Name": "Reading the newspaper",
+      "elder_c": { "Id": "e1de0002-5a10-4c2b-9d11-7b3a90c4e002", "Name": "Arun Mukherjee" },
+      "loggedAt_c": "2026-10-28T03:30:00Z", "mood_c": "Neutral",
+      "transcript_c": "Arun: Read me the sports page, please.\nRobot: Mohun Bagan won last night. Shall I read the match report?\nArun: Yes. Slowly, my left ear is acting up today.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-28T03:30:00Z", "ModifiedOn": "2026-10-28T03:30:00Z"
+    },
+    {
+      "Id": "109a0009-4d82-4e0b-9f37-b6c5a2d10009", "Name": "Evening check-in before going offline",
+      "elder_c": { "Id": "e1de0002-5a10-4c2b-9d11-7b3a90c4e002", "Name": "Arun Mukherjee" },
+      "loggedAt_c": "2026-10-28T21:00:00Z", "mood_c": "Neutral",
+      "transcript_c": "Robot: Good evening, Arun. Have you had dinner?\nArun: Yes, a little while ago.\nRobot: Wonderful. Did you take your evening tablets?\nArun: I will take them in a bit.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-28T21:00:00Z", "ModifiedOn": "2026-10-28T21:00:00Z"
+    },
+    {
+      "Id": "109a000a-4d82-4e0b-9f37-b6c5a2d1000a", "Name": "Talking about his old school friends",
+      "elder_c": { "Id": "e1de0002-5a10-4c2b-9d11-7b3a90c4e002", "Name": "Arun Mukherjee" },
+      "loggedAt_c": "2026-10-27T08:15:00Z", "mood_c": "Positive",
+      "transcript_c": "Arun: I met Dilip at the park yesterday, after forty years!\nRobot: What a lovely surprise. What did you talk about?\nArun: Everything. Cricket, school, the old tram routes.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-27T08:15:00Z", "ModifiedOn": "2026-10-27T08:15:00Z"
+    }
+  ]
+}

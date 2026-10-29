@@ -1,0 +1,88 @@
+{
+  "_meta": {
+    "_table": { "label": "Daily summary", "plural": "Daily summaries", "icon": "NotebookText" },
+    "Name": { "type": "Text", "label": "Headline", "required": true },
+    "elder_c": { "type": "Lookup", "label": "Elder", "lookup": "elders_c", "required": true },
+    "summaryDate_c": { "type": "Date", "label": "Date" },
+    "moodSummary_c": { "type": "Text", "label": "Mood in a line" },
+    "activityLevel_c": { "type": "Picklist", "label": "Activity level", "values": "Low,Normal,High" },
+    "medsTaken_c": { "type": "Number", "label": "Medications taken" },
+    "medsMissed_c": { "type": "Number", "label": "Medications missed" },
+    "avgPulse_c": { "type": "Number", "label": "Average pulse (bpm)" },
+    "avgSpo2_c": { "type": "Number", "label": "Average SpO2 (%)" },
+    "sleepHours_c": { "type": "Decimal", "label": "Sleep (hours)", "precision": 1 },
+    "fullSummary_c": { "type": "MultilineText", "label": "Full summary" }
+  },
+  "records": [
+    {
+      "Id": "5a770001-2c4e-4d19-8b6a-3e91f0a70001", "Name": "Wed 21 Oct — a steady, cheerful day",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "summaryDate_c": "2026-10-21", "moodSummary_c": "Cheerful and chatty", "activityLevel_c": "Normal", "medsTaken_c": 3, "medsMissed_c": 0, "avgPulse_c": 74, "avgSpo2_c": 97, "sleepHours_c": 7.2,
+      "fullSummary_c": "Shanti woke at 6:40 and had tea on the balcony. She took all three medications on time and spent the afternoon on a phone call with a cousin. Mood was cheerful throughout.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-21T20:00:00Z", "ModifiedOn": "2026-10-21T20:00:00Z"
+    },
+    {
+      "Id": "5a770002-2c4e-4d19-8b6a-3e91f0a70002", "Name": "Thu 22 Oct — an active morning",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "summaryDate_c": "2026-10-22", "moodSummary_c": "Upbeat, a little tired by evening", "activityLevel_c": "High", "medsTaken_c": 3, "medsMissed_c": 0, "avgPulse_c": 72, "avgSpo2_c": 98, "sleepHours_c": 7.5,
+      "fullSummary_c": "A busy day: two walks and some time in the garden. SpO2 dipped briefly after climbing the stairs but recovered within two minutes. All medications taken.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-22T20:00:00Z", "ModifiedOn": "2026-10-22T20:00:00Z"
+    },
+    {
+      "Id": "5a770003-2c4e-4d19-8b6a-3e91f0a70003", "Name": "Fri 23 Oct — calm and routine",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "summaryDate_c": "2026-10-23", "moodSummary_c": "Calm", "activityLevel_c": "Normal", "medsTaken_c": 3, "medsMissed_c": 0, "avgPulse_c": 75, "avgSpo2_c": 97, "sleepHours_c": 6.8,
+      "fullSummary_c": "An ordinary Friday. She watched her morning devotional programme, had lunch at 1, and napped for an hour. Everything on schedule.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-23T20:00:00Z", "ModifiedOn": "2026-10-23T20:00:00Z"
+    },
+    {
+      "Id": "5a770004-2c4e-4d19-8b6a-3e91f0a70004", "Name": "Sat 24 Oct — quieter than usual",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "summaryDate_c": "2026-10-24", "moodSummary_c": "Subdued, said her knees ached", "activityLevel_c": "Low", "medsTaken_c": 2, "medsMissed_c": 1, "avgPulse_c": 78, "avgSpo2_c": 96, "sleepHours_c": 5.9,
+      "fullSummary_c": "Shanti stayed mostly in her chair and mentioned aching knees twice. One evening medication was missed after she dozed off. She perked up when the robot played old Hemanta Kumar songs.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-24T20:00:00Z", "ModifiedOn": "2026-10-24T20:00:00Z"
+    },
+    {
+      "Id": "5a770005-2c4e-4d19-8b6a-3e91f0a70005", "Name": "Sun 25 Oct — low energy, missed a tablet",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "summaryDate_c": "2026-10-25", "moodSummary_c": "Quiet, a little low", "activityLevel_c": "Low", "medsTaken_c": 2, "medsMissed_c": 1, "avgPulse_c": 79, "avgSpo2_c": 96, "sleepHours_c": 5.5,
+      "fullSummary_c": "A slow Sunday. The morning blood pressure tablet was taken late after two reminders. Fewer conversations than usual, and she skipped the evening walk.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-25T20:00:00Z", "ModifiedOn": "2026-10-25T20:00:00Z"
+    },
+    {
+      "Id": "5a770006-2c4e-4d19-8b6a-3e91f0a70006", "Name": "Mon 26 Oct — a false alarm, then a good evening",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "summaryDate_c": "2026-10-26", "moodSummary_c": "Embarrassed about the button, then cheerful", "activityLevel_c": "Normal", "medsTaken_c": 3, "medsMissed_c": 0, "avgPulse_c": 76, "avgSpo2_c": 97, "sleepHours_c": 6.4,
+      "fullSummary_c": "She pressed the emergency button by mistake while cooking and was safe when Anita called. Evening was relaxed, with a long video call with her granddaughter.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-26T20:00:00Z", "ModifiedOn": "2026-10-26T20:00:00Z"
+    },
+    {
+      "Id": "5a770007-2c4e-4d19-8b6a-3e91f0a70007", "Name": "Tue 27 Oct — restless night",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "summaryDate_c": "2026-10-27", "moodSummary_c": "Tired but in good spirits", "activityLevel_c": "Normal", "medsTaken_c": 3, "medsMissed_c": 0, "avgPulse_c": 77, "avgSpo2_c": 97, "sleepHours_c": 5.8,
+      "fullSummary_c": "She was up around 4 a.m. looking for her glasses and slept only 5.8 hours. Daytime was fine: she took all medications and walked in the evening.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-27T20:00:00Z", "ModifiedOn": "2026-10-27T20:00:00Z"
+    },
+    {
+      "Id": "5a770008-2c4e-4d19-8b6a-3e91f0a70008", "Name": "Wed 28 Oct — pulse ran a little high",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "summaryDate_c": "2026-10-28", "moodSummary_c": "Chatty, slightly anxious in the afternoon", "activityLevel_c": "Normal", "medsTaken_c": 2, "medsMissed_c": 1, "avgPulse_c": 82, "avgSpo2_c": 96, "sleepHours_c": 6.1,
+      "fullSummary_c": "Pulse averaged 82 bpm with a 12-minute stretch near 104 in the afternoon, which settled with water and rest. Rohan acknowledged the alert. One medication was missed. Worth keeping an eye on over the next few days.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-28T20:00:00Z", "ModifiedOn": "2026-10-28T20:00:00Z"
+    },
+    {
+      "Id": "5a770009-2c4e-4d19-8b6a-3e91f0a70009", "Name": "Tue 27 Oct — a calm day at home",
+      "elder_c": { "Id": "e1de0002-5a10-4c2b-9d11-7b3a90c4e002", "Name": "Arun Mukherjee" },
+      "summaryDate_c": "2026-10-27", "moodSummary_c": "Content", "activityLevel_c": "Normal", "medsTaken_c": 3, "medsMissed_c": 0, "avgPulse_c": 70, "avgSpo2_c": 96, "sleepHours_c": 6.9,
+      "fullSummary_c": "Arun read the newspaper aloud to the robot and did his physio stretches. All medications taken, appetite good.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-27T20:00:00Z", "ModifiedOn": "2026-10-27T20:00:00Z"
+    },
+    {
+      "Id": "5a77000a-2c4e-4d19-8b6a-3e91f0a7000a", "Name": "Wed 28 Oct — robot went offline in the evening",
+      "elder_c": { "Id": "e1de0002-5a10-4c2b-9d11-7b3a90c4e002", "Name": "Arun Mukherjee" },
+      "summaryDate_c": "2026-10-28", "moodSummary_c": "Quiet", "activityLevel_c": "Low", "medsTaken_c": 1, "medsMissed_c": 2, "avgPulse_c": 71, "avgSpo2_c": 95, "sleepHours_c": 6.2,
+      "fullSummary_c": "Data stops after the 9 p.m. check-in, when the robot lost its connection. Two evening medications could not be confirmed. Worth a phone call to make sure he took them.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedOn": "2026-10-28T22:00:00Z", "ModifiedOn": "2026-10-28T22:00:00Z"
+    }
+  ]
+}

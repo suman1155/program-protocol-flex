@@ -1,0 +1,44 @@
+{
+  "_meta": {
+    "_table": { "label": "Elder", "plural": "Elders", "icon": "HeartHandshake" },
+    "Name": { "type": "Text", "label": "Full name", "required": true },
+    "relation_c": { "type": "Text", "label": "Relationship to you" },
+    "dateOfBirth_c": { "type": "Date", "label": "Date of birth" },
+    "deviceId_c": { "type": "Text", "label": "Robot device ID", "required": true },
+    "connection_c": { "type": "Picklist", "label": "Robot status", "values": "Online,Offline" },
+    "lastSeen_c": { "type": "DateTime", "label": "Last seen" },
+    "notes_c": { "type": "MultilineText", "label": "Care notes" }
+  },
+  "records": [
+    {
+      "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001",
+      "Name": "Shanti Mukherjee",
+      "relation_c": "Mother",
+      "dateOfBirth_c": "1948-03-14",
+      "deviceId_c": "CM-ROBO-2041",
+      "connection_c": "Online",
+      "lastSeen_c": "2026-10-29T08:42:00Z",
+      "notes_c": "Prefers Bengali for reminders. Morning tea at 7. Walks with a cane; avoid rearranging furniture in the hallway.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" },
+      "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" },
+      "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" },
+      "CreatedOn": "2026-09-02T09:00:00Z",
+      "ModifiedOn": "2026-10-29T08:42:00Z"
+    },
+    {
+      "Id": "e1de0002-5a10-4c2b-9d11-7b3a90c4e002",
+      "Name": "Arun Mukherjee",
+      "relation_c": "Father",
+      "dateOfBirth_c": "1945-11-02",
+      "deviceId_c": "CM-ROBO-2057",
+      "connection_c": "Offline",
+      "lastSeen_c": "2026-10-28T21:15:00Z",
+      "notes_c": "Hard of hearing in the left ear. Robot speaks slowly and a little louder.",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" },
+      "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" },
+      "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" },
+      "CreatedOn": "2026-09-10T09:00:00Z",
+      "ModifiedOn": "2026-10-28T21:15:00Z"
+    }
+  ]
+}

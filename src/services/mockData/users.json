@@ -1,0 +1,93 @@
+{
+  "_meta": {
+    "Name": { "type": "Text", "label": "Full Name", "required": true },
+    "Email": { "type": "Email", "label": "Email Address", "required": true },
+    "FirstName": { "type": "Text", "label": "First Name", "required": true },
+    "LastName": { "type": "Text", "label": "Last Name", "required": true },
+    "password": { "type": "Text", "label": "Password", "required": true },
+    "AvatarUrl": { "type": "Text", "label": "Avatar Url" },
+    "notifyAlerts_c": { "type": "Boolean", "label": "Alert notifications" },
+    "notifyReminders_c": { "type": "Boolean", "label": "Reminder confirmations" },
+    "notifySummaries_c": { "type": "Boolean", "label": "Daily summary ready" }
+  },
+  "records": [
+    {
+      "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01",
+      "userId": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01",
+      "companyId": "5c1d8e46-3b9a-4f27-8d64-0a2e7b91c5d3",
+      "Name": "Anita Mukherjee",
+      "FirstName": "Anita",
+      "LastName": "Mukherjee",
+      "Email": "anita@caremate.app",
+      "password": "care1234",
+      "AvatarUrl": null,
+      "IsOwner": true,
+      "notifyAlerts_c": true,
+      "notifyReminders_c": true,
+      "notifySummaries_c": true,
+      "accounts": [
+        {
+          "userId": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01",
+          "companyId": "5c1d8e46-3b9a-4f27-8d64-0a2e7b91c5d3",
+          "companyName": "Mukherjee Family",
+          "companyUserId": 1,
+          "isOwner": true,
+          "profile": { "id": 1, "name": "Primary_c" },
+          "companyOwner": { "name": "Anita Mukherjee", "avatarUrl": null, "email": "anita@caremate.app" }
+        }
+      ]
+    },
+    {
+      "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a02",
+      "userId": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a02",
+      "companyId": "5c1d8e46-3b9a-4f27-8d64-0a2e7b91c5d3",
+      "Name": "Rohan Mukherjee",
+      "FirstName": "Rohan",
+      "LastName": "Mukherjee",
+      "Email": "rohan@caremate.app",
+      "password": "care1234",
+      "AvatarUrl": null,
+      "IsOwner": false,
+      "notifyAlerts_c": true,
+      "notifyReminders_c": false,
+      "notifySummaries_c": true,
+      "accounts": [
+        {
+          "userId": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a02",
+          "companyId": "5c1d8e46-3b9a-4f27-8d64-0a2e7b91c5d3",
+          "companyName": "Mukherjee Family",
+          "companyUserId": 2,
+          "isOwner": false,
+          "profile": { "id": 2, "name": "Family_c" },
+          "companyOwner": { "name": "Anita Mukherjee", "avatarUrl": null, "email": "anita@caremate.app" }
+        }
+      ]
+    },
+    {
+      "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a03",
+      "userId": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a03",
+      "companyId": "5c1d8e46-3b9a-4f27-8d64-0a2e7b91c5d3",
+      "Name": "Meera Das",
+      "FirstName": "Meera",
+      "LastName": "Das",
+      "Email": "meera@caremate.app",
+      "password": "care1234",
+      "AvatarUrl": null,
+      "IsOwner": false,
+      "notifyAlerts_c": true,
+      "notifyReminders_c": true,
+      "notifySummaries_c": false,
+      "accounts": [
+        {
+          "userId": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a03",
+          "companyId": "5c1d8e46-3b9a-4f27-8d64-0a2e7b91c5d3",
+          "companyName": "Mukherjee Family",
+          "companyUserId": 3,
+          "isOwner": false,
+          "profile": { "id": 3, "name": "Caregiver_c" },
+          "companyOwner": { "name": "Anita Mukherjee", "avatarUrl": null, "email": "anita@caremate.app" }
+        }
+      ]
+    }
+  ]
+}

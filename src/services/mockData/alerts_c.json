@@ -1,0 +1,88 @@
+{
+  "_meta": {
+    "_table": { "label": "Alert", "plural": "Alerts", "icon": "Siren" },
+    "Name": { "type": "Text", "label": "Alert title", "required": true },
+    "elder_c": { "type": "Lookup", "label": "Elder", "lookup": "elders_c", "required": true },
+    "type_c": { "type": "Picklist", "label": "Type", "values": "Fall,Anomaly,Emergency button" },
+    "severity_c": { "type": "Picklist", "label": "Severity", "values": "High,Medium" },
+    "status_c": { "type": "Picklist", "label": "Status", "values": "New,Acknowledged,Resolved" },
+    "alertTime_c": { "type": "DateTime", "label": "Happened at" },
+    "aiNote_c": { "type": "MultilineText", "label": "AI note" },
+    "handledBy_c": { "type": "Text", "label": "Handled by" },
+    "handledOn_c": { "type": "DateTime", "label": "Handled at" }
+  },
+  "records": [
+    {
+      "Id": "a1e70001-6f20-4b3c-8e5d-91c2d0f70001", "Name": "Possible fall in the living room",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Fall", "severity_c": "High", "status_c": "New", "alertTime_c": "2026-10-29T07:12:00Z",
+      "aiNote_c": "Sudden drop in height near the sofa, then 40 seconds without movement. The robot asked if she was okay and has not heard a reply yet.",
+      "handledBy_c": null, "handledOn_c": null,
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" },
+      "CreatedOn": "2026-10-29T07:12:00Z", "ModifiedOn": "2026-10-29T07:12:00Z"
+    },
+    {
+      "Id": "a1e70002-6f20-4b3c-8e5d-91c2d0f70002", "Name": "Heart rate higher than usual",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Anomaly", "severity_c": "Medium", "status_c": "Acknowledged", "alertTime_c": "2026-10-28T15:30:00Z",
+      "aiNote_c": "Pulse stayed near 104 bpm for 12 minutes while she was seated and chatting. It settled after she drank some water.",
+      "handledBy_c": "Rohan Mukherjee", "handledOn_c": "2026-10-28T15:41:00Z",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a02", "Name": "Rohan Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a02", "Name": "Rohan Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a02", "Name": "Rohan Mukherjee" },
+      "CreatedOn": "2026-10-28T15:30:00Z", "ModifiedOn": "2026-10-28T15:41:00Z"
+    },
+    {
+      "Id": "a1e70003-6f20-4b3c-8e5d-91c2d0f70003", "Name": "Emergency button pressed",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Emergency button", "severity_c": "High", "status_c": "Resolved", "alertTime_c": "2026-10-26T18:05:00Z",
+      "aiNote_c": "Button pressed while she was in the kitchen. She told the robot she had meant to press the lights remote. Confirmed safe on a phone call.",
+      "handledBy_c": "Anita Mukherjee", "handledOn_c": "2026-10-26T18:12:00Z",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" },
+      "CreatedOn": "2026-10-26T18:05:00Z", "ModifiedOn": "2026-10-26T18:12:00Z"
+    },
+    {
+      "Id": "a1e70004-6f20-4b3c-8e5d-91c2d0f70004", "Name": "Skipped the morning blood pressure tablet",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Anomaly", "severity_c": "Medium", "status_c": "Resolved", "alertTime_c": "2026-10-25T04:10:00Z",
+      "aiNote_c": "Two reminders went unanswered. She said she would take it after tea, and the robot confirmed it later in the morning.",
+      "handledBy_c": "Meera Das", "handledOn_c": "2026-10-25T05:30:00Z",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a03", "Name": "Meera Das" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a03", "Name": "Meera Das" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a03", "Name": "Meera Das" },
+      "CreatedOn": "2026-10-25T04:10:00Z", "ModifiedOn": "2026-10-25T05:30:00Z"
+    },
+    {
+      "Id": "a1e70005-6f20-4b3c-8e5d-91c2d0f70005", "Name": "Walking around at night",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Anomaly", "severity_c": "Medium", "status_c": "Acknowledged", "alertTime_c": "2026-10-27T22:50:00Z",
+      "aiNote_c": "Movement in the hallway at 4:20 a.m. for about 25 minutes. She said she could not sleep and was looking for her glasses.",
+      "handledBy_c": "Anita Mukherjee", "handledOn_c": "2026-10-28T02:10:00Z",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" },
+      "CreatedOn": "2026-10-27T22:50:00Z", "ModifiedOn": "2026-10-28T02:10:00Z"
+    },
+    {
+      "Id": "a1e70006-6f20-4b3c-8e5d-91c2d0f70006", "Name": "Fall near the bathroom",
+      "elder_c": { "Id": "e1de0002-5a10-4c2b-9d11-7b3a90c4e002", "Name": "Arun Mukherjee" },
+      "type_c": "Fall", "severity_c": "High", "status_c": "Resolved", "alertTime_c": "2026-10-24T03:45:00Z",
+      "aiNote_c": "He slipped on a wet floor but got up on his own within a minute. He reported a sore knee and no other pain.",
+      "handledBy_c": "Anita Mukherjee", "handledOn_c": "2026-10-24T04:00:00Z",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" },
+      "CreatedOn": "2026-10-24T03:45:00Z", "ModifiedOn": "2026-10-24T04:00:00Z"
+    },
+    {
+      "Id": "a1e70007-6f20-4b3c-8e5d-91c2d0f70007", "Name": "Robot offline for three hours",
+      "elder_c": { "Id": "e1de0002-5a10-4c2b-9d11-7b3a90c4e002", "Name": "Arun Mukherjee" },
+      "type_c": "Anomaly", "severity_c": "Medium", "status_c": "New", "alertTime_c": "2026-10-28T21:20:00Z",
+      "aiNote_c": "The robot stopped sending data after the evening check-in. Likely a Wi-Fi drop, but his last readings were normal.",
+      "handledBy_c": null, "handledOn_c": null,
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a01", "Name": "Anita Mukherjee" },
+      "CreatedOn": "2026-10-28T21:20:00Z", "ModifiedOn": "2026-10-28T21:20:00Z"
+    },
+    {
+      "Id": "a1e70008-6f20-4b3c-8e5d-91c2d0f70008", "Name": "Oxygen level dipped briefly",
+      "elder_c": { "Id": "e1de0001-5a10-4c2b-9d11-7b3a90c4e001", "Name": "Shanti Mukherjee" },
+      "type_c": "Anomaly", "severity_c": "Medium", "status_c": "Resolved", "alertTime_c": "2026-10-22T10:25:00Z",
+      "aiNote_c": "SpO2 read 92% for two minutes after she climbed the stairs, then returned to 97%. No symptoms reported.",
+      "handledBy_c": "Rohan Mukherjee", "handledOn_c": "2026-10-22T11:00:00Z",
+      "Owner": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a02", "Name": "Rohan Mukherjee" }, "CreatedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a02", "Name": "Rohan Mukherjee" }, "ModifiedBy": { "Id": "3f6a1c20-8b4d-4e71-9a52-c0d7e5b81a02", "Name": "Rohan Mukherjee" },
+      "CreatedOn": "2026-10-22T10:25:00Z", "ModifiedOn": "2026-10-22T11:00:00Z"
+    }
+  ]
+}
